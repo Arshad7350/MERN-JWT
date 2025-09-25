@@ -1,0 +1,19 @@
+.btn{
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+form label {
+    height: 40px;
+}
+
+form input {
+    border-radius: 10px;
+}
+
+.box{
+    width: 900px;
+    box-shadow: 5px 6px 5px 4px rgba(6, 40, 51, 0.6);
+    background: rgb(50, 240, 208)
+}

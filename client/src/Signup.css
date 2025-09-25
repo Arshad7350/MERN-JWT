@@ -1,0 +1,28 @@
+.box{
+    width: 900px;
+    box-shadow: 5px 6px 5px 4px rgba(6, 40, 51, 0.6);
+    background: rgb(50, 240, 208)
+}
+
+.head{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+form label{
+    font-size: 19px;
+    font-weight: 500;
+}
+
+form input {
+    height: 40px;
+}
+
+.btn{ 
+    font-size: 18px;
+    font-weight: 500;
+}
+
+p{
+    font-weight: 600;
+}
